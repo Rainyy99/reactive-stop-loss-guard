@@ -5,7 +5,7 @@
 Built for the **Reactive Omni Buildathon** (DoraHacks), **Track 1 — Every Second Counts**.
 Live proof on testnet: Base Sepolia (origin/destination) + Lasna (Reactive Network).
 
-Demo video: [TO FILL after upload]
+Demo video: https://youtu.be/IkSWt9DeY6o
 
 ## The problem
 
